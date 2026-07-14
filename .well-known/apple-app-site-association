@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "3E4E72CE83.com.gidara.openglasses",
+        "paths": ["*"]
+      }
+    ]
+  }
+}
